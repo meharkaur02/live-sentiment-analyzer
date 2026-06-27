@@ -1,0 +1,14 @@
+kafka-python==2.0.2
+transformers==4.40.0
+torch==2.2.2
+tweepy==4.14.0
+newsapi-python==0.2.7
+streamlit==1.33.0
+plotly==5.20.0
+wordcloud==1.9.3
+pandas==2.2.2
+sqlalchemy==2.0.29
+python-dotenv==1.0.1
+requests==2.31.0
+matplotlib==3.8.4
+Pillow==10.3.0
